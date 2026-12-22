@@ -1,0 +1,148 @@
+{
+ "refreshedAt": "2026-12-17T08:02:00+02:00",
+ "refreshedAtText": "Thu 17 Dec, 08:02 SAST",
+ "by": "Demo (synthetic data)",
+ "withheld": [],
+ "files": [
+  {
+   "name": "Media Plan Workbook.xlsx",
+   "path": "Reference/Media Plan Workbook.xlsx",
+   "role": "plan",
+   "lastModified": 1797487200000,
+   "size": 137638,
+   "url": "data/plan.xlsx.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 183520
+  },
+  {
+   "name": "Mapping-Rules.xlsx",
+   "path": "Reference/Mapping-Rules.xlsx",
+   "role": "calcs",
+   "lastModified": 1797487200000,
+   "size": 8798,
+   "url": "data/rules.xlsx.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 11732
+  },
+  {
+   "name": "tier_rules.txt",
+   "path": "state/tier_rules.txt",
+   "role": "zone",
+   "lastModified": 1797487200000,
+   "size": 796,
+   "url": "data/tier_rules.txt.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 1064
+  },
+  {
+   "name": "linkedin_geo.csv",
+   "path": "history/linkedin_geo.csv",
+   "role": "ligeo",
+   "lastModified": 1797487200000,
+   "size": 130880,
+   "url": "data/linkedin_geo.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 174508
+  },
+  {
+   "name": "campday.csv",
+   "path": "inbox/done/campday.csv",
+   "role": "export",
+   "lastModified": 1797487200000,
+   "size": 1109944,
+   "url": "data/campday.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 1479928
+  },
+  {
+   "name": "geocamp.csv",
+   "path": "inbox/done/geocamp.csv",
+   "role": "export",
+   "lastModified": 1797487200000,
+   "size": 875674,
+   "url": "data/geocamp.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 1167568
+  },
+  {
+   "name": "dpday.csv",
+   "path": "inbox/done/dpday.csv",
+   "role": "export",
+   "lastModified": 1797487200000,
+   "size": 62585,
+   "url": "data/dpday.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 83448
+  },
+  {
+   "name": "affiliate.csv",
+   "path": "inbox/done/affiliate.csv",
+   "role": "export",
+   "lastModified": 1797487200000,
+   "size": 26102,
+   "url": "data/affiliate.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 34804
+  },
+  {
+   "name": "status.csv",
+   "path": "inbox/done/status.csv",
+   "role": "export",
+   "lastModified": 1797487200000,
+   "size": 126,
+   "url": "data/status.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 168
+  },
+  {
+   "name": "oppdemo.csv",
+   "path": "inbox/done/oppdemo.csv",
+   "role": "export",
+   "lastModified": 1797487200000,
+   "size": 281859,
+   "url": "data/oppdemo.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 375812
+  },
+  {
+   "name": "opptotals.csv",
+   "path": "inbox/done/opptotals.csv",
+   "role": "export",
+   "lastModified": 1797487200000,
+   "size": 34180,
+   "url": "data/opptotals.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 45576
+  },
+  {
+   "name": "ly_campday.csv",
+   "path": "inbox/done/ly_campday.csv",
+   "role": "export",
+   "lastModified": 1797487200000,
+   "size": 91549,
+   "url": "data/ly_campday.csv.txt",
+   "enc": "base64",
+   "gz": true,
+   "bytes": 122068
+  },
+  {
+   "name": "geo_changelog.json",
+   "path": "Media Plan Workbook.xlsx > Geo Changelog",
+   "role": "aux",
+   "lastModified": 1797487200000,
+   "size": 11655,
+   "url": "data/geo_changelog.json"
+  }
+ ]
+}
